@@ -3,7 +3,7 @@ a notebook for imdb sentiment analysis and app for it.
 includes roberta for the best and used model for the app. with a 95.2 accuracy
 
 for the app
-# Clone the repo
+Clone the repo
 git clone https://github.com/cinaralpozdemir/imdb-sentiment.git
 cd imdb-sentiment
 streamlit run app.py
